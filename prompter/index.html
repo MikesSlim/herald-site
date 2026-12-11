@@ -96,6 +96,10 @@ nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 90%,t
 .txt p{color:var(--soft);margin-top:14px;max-width:46ch}
 .txt .c{font-size:.9em;font-family:"Segoe UI",system-ui,sans-serif;vertical-align:0}
 .cap{margin-top:clamp(32px,4vw,56px)}
+.watch{padding-top:0}
+.vmon{margin-top:clamp(24px,3vw,36px)}
+.vid{position:relative;aspect-ratio:16/9;border-radius:5px;overflow:hidden;background:#000}
+.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
 .alt{background:var(--panel);border-block:1px solid var(--line)}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(24px,4vw,56px);align-items:start}
 .two p.sub{color:var(--soft);margin-top:14px;max-width:46ch}
@@ -165,7 +169,7 @@ footer .tm{flex-basis:100%;font-size:12.5px;color:var(--dim)}
 <body>
 <nav><div class="navin">
   <a class="wordmark" href="#top" aria-label="Herald Prompter, back to the top"><span class="tally" aria-hidden="true"></span>HERALD <span class="sub">PROMPTER</span></a>
-  <div class="links"><a href="#how">How it works</a><a href="#cues">Cues</a><a href="#vmix">Works with vMix</a><a href="#faq">Questions</a><a href="/">Herald for Mac</a></div>
+  <div class="links"><a href="#watch">Watch</a><a href="#how">How it works</a><a href="#cues">Cues</a><a href="#vmix">Works with vMix</a><a href="#faq">Questions</a><a href="/">Herald for Mac</a></div>
   <a class="btn" href="#join">Join early access</a>
 </div></nav>
 
@@ -194,8 +198,16 @@ footer .tm{flex-basis:100%;font-size:12.5px;color:var(--dim)}
   <p class="note" style="margin-top:12px">From a real take: Sam's script and cues, the calls Herald Prompter sent, and the picture vMix recorded at each cue. Sam is an AI-generated presenter; the cues and the switching are real.</p>
 </div></header>
 
-<!-- VIDEO SLOT (owner 11 Dec: demo above stays SILENT; sound comes only from this video, click to play): once the re-rendered
-     Cut 4 is on YouTube, embed it here with youtube-nocookie.com, no autoplay, plus a line saying the presenter is AI-generated. -->
+<!-- THE VIDEO (owner 11 Dec: the demo above stays SILENT; sound comes only from this video, click to play).
+     Cut 5 on YouTube (RXwhqJ8v7ts, public, 1:42), youtube-nocookie, no autoplay. Copy = the approved YouTube description. -->
+<section class="band watch" id="watch"><div class="wrap">
+  <div class="shead"><h2>Watch the take, <em>with sound</em></h2><p>The first 43 seconds are vMix's own recording, unedited. Every slide, name title, camera cut and music fade was fired by Herald Prompter as Sam reached that line of her script: 21 cues, no clicker, no operator. Then we rewind and show the prompter next to what the audience saw.</p></div>
+  <div class="mon vmon"><span class="lamp red" aria-hidden="true"></span>
+    <div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/RXwhqJ8v7ts?rel=0" title="Video: the teleprompter that switches vMix as you speak (Herald Prompter, 1 minute 42 seconds)" loading="lazy" allow="clipboard-write; encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+    <div class="umd"><span>The take</span><span>1:42 · click to play</span></div>
+  </div>
+  <p class="note" style="margin-top:12px">Sam Rivera is an AI-generated presenter, picture and voice. The software, the vMix show and the cues are real: her voice was played through a speaker into a microphone, and Herald Prompter listened to it.</p>
+</div></section>
 
 <section class="band" id="how"><div class="wrap">
   <div class="shead"><h2>Write it, read it, and <em>vMix follows</em></h2><p>Three steps, shown in the real app: the script is a Word file, the cues are its red words in square brackets, and vMix does the rest.</p></div>
